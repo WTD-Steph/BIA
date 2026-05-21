@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "../Logo";
-import { NAV_LINKS, ROUTES, TOKOPEDIA_STORE_URL } from "@/lib/links";
+import { NAV_LINKS, ROUTES, WA_URL } from "@/lib/links";
 
 export function Nav() {
   return (
@@ -17,15 +17,12 @@ export function Nav() {
           ))}
         </div>
         <a
-          href={TOKOPEDIA_STORE_URL}
+          href={WA_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full bg-navy px-4 py-2 text-xs font-semibold text-white transition hover:bg-navy-deep"
         >
-          Toko Tokopedia
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M7 17L17 7M9 7h8v8" />
-          </svg>
+          Hubungi Kami
         </a>
       </div>
     </nav>

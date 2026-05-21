@@ -23,7 +23,7 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!p) return {};
   return {
     title: p.name,
-    description: `${p.name} — ${formatIdr(p.priceIdr)}. Beli di BIA via Tokopedia.`,
+    description: `${p.name} — ${formatIdr(p.priceIdr)}. Tersedia di katalog Berkat Import Asia.`,
   };
 }
 

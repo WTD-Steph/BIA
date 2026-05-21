@@ -7,8 +7,7 @@ import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { ProductCard } from "@/components/ProductCard";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { TokopediaButton } from "@/components/TokopediaButton";
-import { ROUTES, TOKOPEDIA_PRODUCT_LIST_URL } from "@/lib/links";
+import { ROUTES } from "@/lib/links";
 
 interface Props {
   params: { slug: string };
@@ -33,7 +32,6 @@ export default function VehiclePage({ params }: Props) {
   if (!v) return notFound();
 
   const seeded = productsByVehicle(v.slug);
-  const tokopediaSearch = `${TOKOPEDIA_PRODUCT_LIST_URL}?q=${encodeURIComponent(v.model.split(" ")[0])}`;
 
   return (
     <>
@@ -76,17 +74,13 @@ export default function VehiclePage({ params }: Props) {
             {seeded.length === 0 ? (
               <div className="rounded-lg border border-dashed border-steel-light bg-paper-card p-10 text-center">
                 <p className="text-ink/70">
-                  Belum ada produk yang kami daftar untuk model ini di situs.
-                  Cek langsung di Tokopedia atau tanya tim kami.
+                  Listing detail untuk {v.brand} {v.model} sedang kami unggah
+                  ulang. Tanya tim kami untuk daftar lengkap, harga, dan stok
+                  terkini.
                 </p>
-                <div className="mt-5 flex flex-wrap justify-center gap-3">
-                  <TokopediaButton
-                    href={tokopediaSearch}
-                    label={`Cari "${v.model.split(" ")[0]}" di Tokopedia`}
-                  />
+                <div className="mt-5">
                   <WhatsAppButton
                     message={`Halo BIA, saya butuh sparepart ${v.brand} ${v.model}: `}
-                    variant="outline"
                   />
                 </div>
               </div>
@@ -100,17 +94,6 @@ export default function VehiclePage({ params }: Props) {
                     <ProductCard key={p.slug} product={p} />
                   ))}
                 </div>
-                <p className="mt-6 text-sm text-ink/60">
-                  Tidak ketemu bagian yang kamu cari?{" "}
-                  <a
-                    href={tokopediaSearch}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-navy hover:underline"
-                  >
-                    Cek seluruh listing di Tokopedia →
-                  </a>
-                </p>
               </>
             )}
           </div>

@@ -1,9 +1,5 @@
 // Central link constants. Replace placeholders when the founder confirms.
 
-export const TOKOPEDIA_STORE_URL = "https://www.tokopedia.com/berkatimport";
-export const TOKOPEDIA_PRODUCT_LIST_URL =
-  "https://www.tokopedia.com/berkatimport/product";
-
 // TODO(founder): real WhatsApp number for the shop. Falls back to wa.me homepage.
 export const WA_NUMBER = ""; // e.g. "6281234567890"
 export const WA_URL = WA_NUMBER
@@ -33,6 +29,3 @@ export const NAV_LINKS = [
   { label: "Tentang", href: ROUTES.tentang },
   { label: "Kontak", href: ROUTES.kontak },
 ];
-
-export const tokopediaEtalaseUrl = (alias: string) =>
-  `https://www.tokopedia.com/berkatimport/etalase/${alias}`;

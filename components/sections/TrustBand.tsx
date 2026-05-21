@@ -1,11 +1,9 @@
-import { SHOP_STATS } from "@/lib/shop";
-
 export function TrustBand() {
   const items = [
-    { k: "Power Merchant Pro", v: "Verifikasi Tokopedia tier 3" },
-    { k: "Rating " + SHOP_STATS.rating + "★", v: "Dari pembeli Tokopedia" },
-    { k: "Kirim dari Jakarta Pusat", v: "JNE, J&T, SiCepat, Instant" },
-    { k: "Cicilan 0%", v: "Berbagai bank via Tokopedia" },
+    { k: "400+ Produk", v: "Katalog rem, suspensi, kemudi, bahan bakar" },
+    { k: "Kirim Seluruh Indonesia", v: "JNE, J&T, SiCepat, kurir instan" },
+    { k: "Konsultasi Gratis", v: "Tim respon < 1 jam pada jam kerja" },
+    { k: "Cicilan 0%", v: "Tersedia berbagai bank" },
   ];
   return (
     <section className="border-b border-steel-light/60 bg-navy text-white">

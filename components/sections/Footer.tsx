@@ -4,7 +4,6 @@ import {
   CONTACT_EMAIL,
   NAV_LINKS,
   ROUTES,
-  TOKOPEDIA_STORE_URL,
   WA_URL,
 } from "@/lib/links";
 import { SHOP_STATS } from "@/lib/shop";
@@ -12,7 +11,7 @@ import { SHOP_STATS } from "@/lib/shop";
 export function Footer() {
   return (
     <footer className="bg-navy-deep text-white/80">
-      <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Logo height={28} variant="white" />
           <p className="mt-4 max-w-sm text-sm text-white/70">
@@ -32,12 +31,6 @@ export function Footer() {
             { label: "Lokasi & jam buka", href: ROUTES.kontak },
           ]}
         />
-        <FooterCol
-          h="Marketplace"
-          items={[
-            { label: "Tokopedia", href: TOKOPEDIA_STORE_URL, external: true },
-          ]}
-        />
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-6 py-4 text-xs text-white/50">
@@ -45,7 +38,7 @@ export function Footer() {
             © {new Date().getFullYear()} Berkat Import Asia. Semua merek &amp;
             model kendaraan adalah milik pemiliknya.
           </span>
-          <span>{SHOP_STATS.badge} · Tokopedia</span>
+          <span>Sejak {SHOP_STATS.openSince} · {SHOP_STATS.location}</span>
         </div>
       </div>
     </footer>

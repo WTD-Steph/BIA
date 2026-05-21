@@ -6,8 +6,8 @@ import { productsByCategory } from "@/lib/products";
 import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { ProductCard } from "@/components/ProductCard";
-import { TokopediaButton } from "@/components/TokopediaButton";
-import { ROUTES, tokopediaEtalaseUrl } from "@/lib/links";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { ROUTES } from "@/lib/links";
 
 interface Props {
   params: { slug: string };
@@ -53,14 +53,8 @@ export default function CategoryPage({ params }: Props) {
             )}
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <span className="font-mono text-sm text-steel-dark">
-                {cat.count} produk di etalase
+                {cat.count} produk dalam katalog
               </span>
-              <TokopediaButton
-                href={tokopediaEtalaseUrl(cat.tokopediaAlias)}
-                label="Lihat etalase di Tokopedia"
-                size="sm"
-                variant="outline"
-              />
             </div>
           </div>
         </header>
@@ -70,13 +64,12 @@ export default function CategoryPage({ params }: Props) {
             {seeded.length === 0 ? (
               <div className="rounded-lg border border-dashed border-steel-light bg-paper-card p-10 text-center">
                 <p className="text-ink/70">
-                  Listing kategori ini belum kami muat ke situs. Sementara, cek
-                  langsung etalase di Tokopedia.
+                  Listing detail kategori ini sedang kami unggah ulang. Tanya
+                  tim kami untuk daftar lengkap, harga, dan stok terkini.
                 </p>
                 <div className="mt-5">
-                  <TokopediaButton
-                    href={tokopediaEtalaseUrl(cat.tokopediaAlias)}
-                    label={`Buka ${cat.name} di Tokopedia`}
+                  <WhatsAppButton
+                    message={`Halo BIA, saya ingin daftar produk dari kategori "${cat.name}".`}
                   />
                 </div>
               </div>

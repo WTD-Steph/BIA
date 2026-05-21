@@ -25,9 +25,10 @@ export default function TentangPage() {
               Sparepart impor yang tahu cocoknya ke mobil apa.
             </h1>
             <p className="mt-5 text-lg text-ink/70">
-              {SHOP_STATS.name} ({SHOP_STATS.initialism}) adalah importir
-              suku cadang aftermarket yang berfokus pada truk ringan komersial
-              dan mobil penumpang populer di pasar Indonesia.
+              {SHOP_STATS.name} ({SHOP_STATS.initialism}) adalah importir suku
+              cadang aftermarket yang berfokus pada truk ringan komersial dan
+              mobil penumpang populer di pasar Indonesia. Berbasis di{" "}
+              {SHOP_STATS.location}, sejak {SHOP_STATS.openSince}.
             </p>
           </div>
         </header>
@@ -38,15 +39,15 @@ export default function TentangPage() {
           <div className="mx-auto max-w-3xl space-y-10 px-6 py-16">
             <Block
               h="Yang kami kerjakan"
-              body="Kami mengimpor dan menjual sparepart rem, suspensi, kemudi, bahan bakar, dan starter untuk Isuzu Elf, Mitsubishi Canter & Triton, Hino Dutro, Toyota Hilux/Innova/Fortuner/Avanza/Kijang, Daihatsu Xenia, Suzuki APV/Futura/Carry/Ertiga, dan banyak model lain. Total lebih dari 400 listing aktif."
+              body="Kami mengimpor dan menyalurkan komponen rem, suspensi, kemudi, bahan bakar, dan starter untuk Isuzu Elf, Mitsubishi Canter & Triton, Hino Dutro, Toyota Hilux/Innova/Fortuner/Avanza/Kijang, Daihatsu Xenia, Suzuki APV/Futura/Carry/Ertiga, dan banyak model lain. Total lebih dari 400 line item aktif."
             />
             <Block
               h="Kenapa beli dari kami"
-              body={`Status ${SHOP_STATS.badge} di Tokopedia (tier 3) berarti kami terverifikasi sebagai penjual terpercaya. Rating ${SHOP_STATS.rating}★ dari ratusan transaksi nyata. Kami kirim dari ${SHOP_STATS.location} dengan opsi instant courier, JNE, J&T, dan SiCepat.`}
+              body="Setiap part yang kami jual sudah dipetakan ke model dan tahun kendaraan, sehingga kemungkinan salah beli jauh lebih kecil. Tim kami siap mengonfirmasi kecocokan sebelum kamu transfer. Pengiriman dilakukan dari Jakarta Pusat ke seluruh Indonesia dengan opsi instant courier untuk Jabodetabek, JNE/J&T/SiCepat untuk luar kota."
             />
             <Block
-              h="Cara order"
-              body="Lihat produk di situs ini, lalu klik 'Beli di Tokopedia' untuk transaksi (aman, ada Cicilan 0%, dan dapat poin Tokopedia). Atau chat WhatsApp kami untuk konsultasi cocok-tidaknya part ke mobil kamu — jawaban biasanya dalam 1 jam."
+              h="Untuk siapa"
+              body="Bengkel, fleet operator truk ringan, dan pemilik kendaraan pribadi. Untuk pembelian volume / B2B, hubungi kami via email atau WhatsApp untuk pricing khusus dan term pengiriman."
             />
           </div>
         </section>

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { TokopediaButton } from "@/components/TokopediaButton";
-import { CONTACT_EMAIL, TOKOPEDIA_STORE_URL } from "@/lib/links";
+import { CONTACT_EMAIL } from "@/lib/links";
 import { SHOP_STATS } from "@/lib/shop";
 
 export const metadata: Metadata = {
   title: "Kontak",
   description:
-    "WhatsApp, email, dan lokasi toko Berkat Import Asia di Jakarta Pusat.",
+    "WhatsApp, email, dan lokasi Berkat Import Asia di Jakarta Pusat.",
 };
 
 export default function KontakPage() {
@@ -45,13 +44,6 @@ export default function KontakPage() {
               }
             />
             <Card
-              h="Tokopedia"
-              body="Untuk checkout, pembayaran dengan Cicilan 0%, dan poin Tokopedia."
-              action={
-                <TokopediaButton href={TOKOPEDIA_STORE_URL} label="Buka Toko" />
-              }
-            />
-            <Card
               h="Email"
               body="Untuk permintaan B2B, faktur, atau pertanyaan yang lebih panjang."
               action={
@@ -65,10 +57,19 @@ export default function KontakPage() {
             />
             <Card
               h="Lokasi"
-              body={`${SHOP_STATS.location}. Kirim ke seluruh Indonesia via JNE, J&T, SiCepat, dan kurir instan.`}
+              body={`${SHOP_STATS.location}. Kirim ke seluruh Indonesia via JNE, J&T, SiCepat, dan kurir instan untuk Jabodetabek.`}
               action={
                 <span className="font-mono text-xs text-steel">
-                  {SHOP_STATS.badge} · Sejak {SHOP_STATS.openSince}
+                  Sejak {SHOP_STATS.openSince}
+                </span>
+              }
+            />
+            <Card
+              h="Jam Operasional"
+              body="Senin – Sabtu, 08.00 – 17.00 WIB. Pesan di luar jam tetap kami terima dan dibalas hari kerja berikutnya."
+              action={
+                <span className="font-mono text-xs text-steel">
+                  Zona waktu: GMT+7 (WIB)
                 </span>
               }
             />
