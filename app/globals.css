@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bia-navy: #1e3a8a;
+  --bia-navy-deep: #172554;
+  --bia-navy-bright: #2563eb;
+  --bia-steel: #6b7280;
+  --bia-steel-dark: #374151;
+  --bia-steel-light: #d1d5db;
+  --bia-amber: #f59e0b;
+  --bia-paper: #f8fafc;
+  --bia-ink: #0f172a;
+}
+
+html,
+body {
+  background: var(--bia-paper);
+  color: var(--bia-ink);
+}
+
+/* Industrial diagonal stripe — used as hero accent. */
+.stripes-steel {
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 14px,
+    rgba(15, 23, 42, 0.05) 14px 15px
+  );
+}
+
+.hero-blueprint {
+  background:
+    radial-gradient(circle at 12% 15%, rgba(37, 99, 235, 0.18), transparent 45%),
+    radial-gradient(circle at 90% 85%, rgba(245, 158, 11, 0.18), transparent 45%),
+    var(--bia-paper);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--bia-navy);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
