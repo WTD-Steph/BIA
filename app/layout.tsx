@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · BIA",
   },
   description:
-    "Spesialis suku cadang impor untuk Isuzu Elf, Mitsubishi Canter, Hino Dutro, Toyota Hilux/Innova, dan lebih dari 400 produk lain. Kirim dari Jakarta Pusat, sejak Mei 2024.",
+    "Suku cadang impor berkualitas standar internasional untuk Isuzu Elf, Mitsubishi Canter, Hino Dutro, Toyota Hilux/Innova, dan lebih dari 400 produk lain. Kirim ke seluruh Indonesia.",
 };
 
 export const viewport = {

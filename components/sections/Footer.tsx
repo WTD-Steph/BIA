@@ -15,8 +15,8 @@ export function Footer() {
         <div>
           <Logo height={28} variant="white" />
           <p className="mt-4 max-w-sm text-sm text-white/70">
-            {SHOP_STATS.tagline} Kirim dari {SHOP_STATS.location}, sejak{" "}
-            {SHOP_STATS.openSince}.
+            {SHOP_STATS.tagline} Berkualitas dengan standar internasional,
+            kirim ke seluruh Indonesia.
           </p>
         </div>
         <FooterCol
@@ -38,7 +38,7 @@ export function Footer() {
             © {new Date().getFullYear()} Berkat Import Asia. Semua merek &amp;
             model kendaraan adalah milik pemiliknya.
           </span>
-          <span>Sejak {SHOP_STATS.openSince} · {SHOP_STATS.location}</span>
+          <span>Standar Internasional · Kirim Seluruh Indonesia</span>
         </div>
       </div>
     </footer>

@@ -77,8 +77,8 @@ export default function ProductPage({ params }: Props) {
 
               <dl className="mt-10 space-y-4 border-t border-steel-light pt-6 text-sm">
                 <Row label="Kondisi" value="Baru" />
-                <Row label="Asal" value="Impor" />
-                <Row label="Kirim dari" value="Jakarta Pusat" />
+                <Row label="Standar" value="Internasional" />
+                <Row label="Pengiriman" value="Seluruh Indonesia" />
                 {cat && (
                   <Row
                     label="Kategori"

@@ -3,12 +3,11 @@ import { Nav } from "@/components/sections/Nav";
 import { Footer } from "@/components/sections/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CONTACT_EMAIL } from "@/lib/links";
-import { SHOP_STATS } from "@/lib/shop";
 
 export const metadata: Metadata = {
   title: "Kontak",
   description:
-    "WhatsApp, email, dan lokasi Berkat Import Asia di Jakarta Pusat.",
+    "WhatsApp, email, dan info pengiriman Berkat Import Asia ke seluruh Indonesia.",
 };
 
 export default function KontakPage() {
@@ -56,11 +55,11 @@ export default function KontakPage() {
               }
             />
             <Card
-              h="Lokasi"
-              body={`${SHOP_STATS.location}. Kirim ke seluruh Indonesia via JNE, J&T, SiCepat, dan kurir instan untuk Jabodetabek.`}
+              h="Pengiriman"
+              body="Kami kirim ke seluruh Indonesia via JNE, J&T, dan SiCepat. Tersedia opsi kurir instan untuk wilayah Jabodetabek."
               action={
                 <span className="font-mono text-xs text-steel">
-                  Sejak {SHOP_STATS.openSince}
+                  Standar Internasional
                 </span>
               }
             />

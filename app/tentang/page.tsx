@@ -8,7 +8,7 @@ import { SHOP_STATS } from "@/lib/shop";
 export const metadata: Metadata = {
   title: "Tentang Berkat Import Asia",
   description:
-    "Spesialis suku cadang impor untuk truk ringan dan mobil penumpang. Berbasis di Jakarta Pusat, sejak Mei 2024.",
+    "Spesialis suku cadang impor berkualitas standar internasional untuk truk ringan dan mobil penumpang. Kirim ke seluruh Indonesia.",
 };
 
 export default function TentangPage() {
@@ -26,9 +26,9 @@ export default function TentangPage() {
             </h1>
             <p className="mt-5 text-lg text-ink/70">
               {SHOP_STATS.name} ({SHOP_STATS.initialism}) adalah importir suku
-              cadang aftermarket yang berfokus pada truk ringan komersial dan
-              mobil penumpang populer di pasar Indonesia. Berbasis di{" "}
-              {SHOP_STATS.location}, sejak {SHOP_STATS.openSince}.
+              cadang aftermarket berkualitas dengan standar internasional,
+              berfokus pada truk ringan komersial dan mobil penumpang populer
+              di pasar Indonesia.
             </p>
           </div>
         </header>
@@ -43,7 +43,7 @@ export default function TentangPage() {
             />
             <Block
               h="Kenapa beli dari kami"
-              body="Setiap part yang kami jual sudah dipetakan ke model dan tahun kendaraan, sehingga kemungkinan salah beli jauh lebih kecil. Tim kami siap mengonfirmasi kecocokan sebelum kamu transfer. Pengiriman dilakukan dari Jakarta Pusat ke seluruh Indonesia dengan opsi instant courier untuk Jabodetabek, JNE/J&T/SiCepat untuk luar kota."
+              body="Setiap komponen mengikuti standar dimensi dan material internasional, sehingga performa dan keawetannya setara produk pabrikan. Setiap part sudah dipetakan ke model dan tahun kendaraan, jadi kemungkinan salah beli jauh lebih kecil. Tim kami siap mengonfirmasi kecocokan sebelum kamu transfer. Kami mengirim ke seluruh Indonesia via JNE, J&T, SiCepat, dengan opsi kurir instan untuk Jabodetabek."
             />
             <Block
               h="Untuk siapa"

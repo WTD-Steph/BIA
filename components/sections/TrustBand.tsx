@@ -1,9 +1,9 @@
 export function TrustBand() {
   const items = [
-    { k: "400+ Produk", v: "Katalog rem, suspensi, kemudi, bahan bakar" },
+    { k: "Standar Internasional", v: "Komponen impor presisi tinggi" },
+    { k: "400+ Produk Aktif", v: "Rem, suspensi, kemudi, bahan bakar" },
     { k: "Kirim Seluruh Indonesia", v: "JNE, J&T, SiCepat, kurir instan" },
     { k: "Konsultasi Gratis", v: "Tim respon < 1 jam pada jam kerja" },
-    { k: "Cicilan 0%", v: "Tersedia berbagai bank" },
   ];
   return (
     <section className="border-b border-steel-light/60 bg-navy text-white">

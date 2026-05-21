@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ROUTES } from "@/lib/links";
 import { CATEGORIES } from "@/lib/categories";
-import { SHOP_STATS } from "@/lib/shop";
 
 export function Hero() {
   // Pick top categories by count for the spotlight card.
@@ -14,7 +13,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.2fr_1fr] md:py-28">
         <div>
           <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-steel-dark">
-            Berkat Import Asia · {SHOP_STATS.location} · Sejak {SHOP_STATS.openSince}
+            Berkat Import Asia · Berkualitas, Standar Internasional
           </p>
           <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-ink md:text-6xl">
             Suku cadang impor{" "}
@@ -22,9 +21,10 @@ export function Hero() {
             penumpang.
           </h1>
           <p className="mt-5 max-w-xl text-lg text-ink/70">
-            Katalog komponen rem, suspensi, kemudi, bahan bakar, dan starter
-            untuk Isuzu Elf, Mitsubishi Canter, Hino Dutro, Toyota
-            Hilux/Innova, dan puluhan model lain.
+            Komponen rem, suspensi, kemudi, bahan bakar, dan starter dengan
+            kualitas standar internasional untuk Isuzu Elf, Mitsubishi Canter,
+            Hino Dutro, Toyota Hilux/Innova, dan puluhan model lain. Kirim ke
+            seluruh Indonesia.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
